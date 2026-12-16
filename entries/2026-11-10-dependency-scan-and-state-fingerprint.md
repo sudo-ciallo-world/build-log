@@ -1,7 +1,7 @@
 ---
 date: 2026-11-10
 project: focusflow
-reviewed: false
+takeaway_from: perf-root-cause-architecture-first
 tags: [performance, indexing, sync, fingerprint]
 ---
 # Sync rounds spent 4.7 s scanning 14,000 edges, and a fingerprint that changed every second
@@ -27,4 +27,4 @@ Timed each step of one sync round. Compared old and new outputs byte for byte on
   and again after injecting 400 extra dependencies.
 
 ## Takeaway
-A change marker is only useful if it ignores fields that change for reasons you don't care about.
+Same rule as the memory fix: go for the root cause, not a patch. Build the index once per round, and fingerprint only the fields you actually care about.

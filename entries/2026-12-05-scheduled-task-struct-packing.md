@@ -1,7 +1,7 @@
 ---
 date: 2026-12-05
 project: desktop
-reviewed: false
+takeaway_from: trial-watch-auto-eval
 tags: [windows, scheduled-task, ctypes, silent-failure]
 ---
 # A daily maintenance task failed silently for 6 days because of struct packing
@@ -26,4 +26,4 @@ Read the job's log, then ran a probe task under the same identity as the real on
 6 days of silent failure. After adding `_pack_ = 4` the probe task under the real identity could open the process.
 
 ## Takeaway
-Test scheduled jobs under the identity they run as. A job that only writes errors to a log nobody reads is a silent failure.
+Every scheduled job gets a check that it really ran, set up on the day the job is made. Nobody should have to ask whether it is still working.

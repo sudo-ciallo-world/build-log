@@ -1,7 +1,7 @@
 ---
 date: 2026-09-12
 project: agent-bench
-reviewed: false
+takeaway_from: bench-run-purity
 tags: [llm-agents, benchmark, data-quality]
 ---
 # A benchmark "winner" was secretly running a different model
@@ -27,4 +27,4 @@ Clean rerun: 11 tasks x 3 harnesses x 3 repeats = 99 runs, 99/99 passed, 0 impur
 so the real difference was cost: one harness pushed 2.2x the context of another for the same tasks.
 
 ## Takeaway
-Before comparing results, check what actually ran.
+Check every run's real model and output size before comparing anything. A batch where one tool quietly switched models is worse than no data, so drop it and rerun.

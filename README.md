@@ -12,12 +12,13 @@ Each entry is one problem. The point is the reasoning trail, not the fix alone:
 | Actual cause | What it really was |
 | How I measured | The tool or test that settled it |
 | Numbers after the fix | Before/after, measured the same way |
-| Takeaway | One line I'd tell someone else |
+| Takeaway | What I decided after it happened, in one or two lines |
 
 File name: `entries/YYYY-MM-DD-<slug>.md`. The date is when the problem was found.
 
-Frontmatter: `date`, `project`, `tags`, and `reviewed`. `reviewed: false` means the entry was
-drafted from my notes and I haven't re-read it yet.
+Frontmatter: `date`, `project`, `tags`, and `takeaway_from`. The takeaway comes from the
+feedback and decisions I gave at the time; `takeaway_from` names the note it was taken from,
+or `-` when I gave none and the line is the agent's own summary.
 
 Most of the code behind these entries was written together with coding agents. Where an agent's
 first idea was wrong, the entry says so, because steering them is half of the work.

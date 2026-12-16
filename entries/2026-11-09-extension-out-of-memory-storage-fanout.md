@@ -1,7 +1,7 @@
 ---
 date: 2026-11-09
 project: focusflow-browser-extension
-reviewed: false
+takeaway_from: perf-root-cause-architecture-first
 tags: [browser-extension, memory, chrome-storage, cpu-profile]
 ---
 # Extension crashes were a JS heap overflow caused by rewriting one big storage key
@@ -33,4 +33,4 @@ Three layers:
 - After all rounds the extension process settled at about 0.39 cores.
 
 ## Takeaway
-Cost = how often x cost per operation x fan-out. If the cost per operation grows with total data size, that's the root cause, even when the fix is a bigger change.
+Put the root-cause redesign on the table first, even when it is the bigger change. What matters is low CPU and few bugs, not a small diff. Everyday writes touch only the current task; whole-graph work runs in its own batch.

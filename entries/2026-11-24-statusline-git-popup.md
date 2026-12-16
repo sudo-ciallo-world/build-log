@@ -1,7 +1,7 @@
 ---
 date: 2026-11-24
 project: dev-tooling
-reviewed: false
+takeaway_from: codex-statusline-git-popup
 tags: [windows, sandbox, statusline, git]
 ---
 # Random git.exe crash popups came from a status bar running inside a sandbox
@@ -22,4 +22,4 @@ Checked the sandbox log for git process starts before and after the change.
 Removed the git items from the config and from a second copy kept by a config manager. The sandbox log showed 0 git calls afterwards.
 
 ## Takeaway
-Status bars run all the time. Anything they shell out to is a hot path.
+Something that runs all day must never show a window or an error popup. A popup from a status bar looks like a real failure and costs attention every time.

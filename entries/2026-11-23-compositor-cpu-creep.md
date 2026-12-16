@@ -1,7 +1,7 @@
 ---
 date: 2026-11-23
 project: desktop
-reviewed: false
+takeaway_from: dwm-creep-mouse-lag
 tags: [windows, dwm, performance, window-events]
 ---
 # Desktop compositor crept from 15% to over 100% of a core in one week
@@ -26,4 +26,4 @@ Counted the window-move events per 5-second window and compared per-process CPU 
   game CPU 0.32 cores down to 0.02.
 
 ## Takeaway
-When a system process climbs slowly over days, look for who is feeding it events, not at the process itself.
+Fix it without asking the user to change how they work. The game stays minimized, so the fix slows down the minimized window instead of closing it.

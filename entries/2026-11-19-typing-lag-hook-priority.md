@@ -1,7 +1,7 @@
 ---
 date: 2026-11-19
 project: desktop
-reviewed: false
+takeaway_from: input-hook-priority
 tags: [windows, input, keyboard-hooks, priority]
 ---
 # Typing lagged because keyboard hook processes ran at low priority
@@ -25,4 +25,4 @@ A priority guard keeps hook processes and input methods at High. Keyboard lag un
 The mouse part was not fully explained; a separate whole-desktop freeze was traced to a burst of short-lived processes.
 
 ## Takeaway
-Low-level input hooks are serial. One starved hook process delays every keystroke.
+Typing and the mouse have to stay smooth even when the CPU is full. Background work may be slow; input may not.

@@ -1,7 +1,7 @@
 ---
 date: 2026-11-25
 project: background-services
-reviewed: false
+takeaway_from: messenger-mcp-headless
 tags: [windows, subprocess, creationflags]
 ---
 # DETACHED_PROCESS silently cancels CREATE_NO_WINDOW
@@ -25,4 +25,4 @@ Switched to `CREATE_NO_WINDOW | CREATE_NEW_PROCESS_GROUP`, so grandchildren inhe
 Since then every background job has to pass a check that triggers it and watches 30 s for any new window before it ships.
 
 ## Takeaway
-Hide the console at creation and check the whole process tree. Hiding windows after they appear doesn't count.
+No window from the moment a process is created, for the whole chain of child processes. Hiding it afterwards doesn't count, and a background tool nobody uses shouldn't start at all.

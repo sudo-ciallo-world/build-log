@@ -1,7 +1,7 @@
 ---
 date: 2026-12-11
 project: dev-tooling
-reviewed: false
+takeaway_from: -
 tags: [windows, filesystem, junction, incident]
 ---
 # A cleanup script followed a link and deleted 2,212 shared runtime files
@@ -22,4 +22,4 @@ Not written down at the time.
 2,212 files restored. Every walk that moves or deletes files now checks `islink` / `isjunction` before descending.
 
 ## Takeaway
-On Windows, links and junctions look like folders. Any delete walk must test for them first.
+On Windows, links and junctions look like folders. Check for them before any recursive move or delete, or you end up deleting another program's real files.

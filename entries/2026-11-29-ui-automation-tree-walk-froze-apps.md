@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29
 project: desktop
-reviewed: false
+takeaway_from: ditto-hang-screenpipe-uia
 tags: [windows, ui-automation, etw, performance]
 ---
 # A screen recorder froze other apps by walking their whole accessibility tree
@@ -25,4 +25,4 @@ For the file manager: 984 + 476 calls in 15 s.
 - Suspending the recorder dropped the file manager from 0.5 to 0.02 cores. The recorder stays off.
 
 ## Takeaway
-Accessibility APIs are a hidden load path. A "passive" observer can cost more than the app it watches.
+If a background recorder freezes the apps you actually use, turn it off. Its benefit has to beat what it costs the foreground.

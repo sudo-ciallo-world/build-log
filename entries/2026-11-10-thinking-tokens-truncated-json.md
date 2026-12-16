@@ -1,7 +1,7 @@
 ---
 date: 2026-11-10
 project: focusflow-browser-extension
-reviewed: false
+takeaway_from: model-switch-clear-stuck-failures
 tags: [llm, gemini, max-tokens, json]
 ---
 # 2,000 failed LLM calls because thinking tokens count toward max_tokens
@@ -25,4 +25,4 @@ Thinking = total tokens - input - answer, per call. Tried caps of 600 and 8,000;
 Fallback cap raised to at least 65,536, since one call used 31.8k. A `finish_reason=length` now raises an explicit truncation error instead of a JSON parse error.
 
 ## Takeaway
-Read how each provider counts output tokens. A parse error is often a truncation error in disguise.
+When you switch model or channel, check in the same task what the new one breaks and what the old one left stuck. Don't stop at changing the config.

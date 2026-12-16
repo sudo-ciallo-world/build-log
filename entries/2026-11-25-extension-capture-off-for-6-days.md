@@ -1,7 +1,7 @@
 ---
 date: 2026-11-25
 project: focusflow-browser-extension
-reviewed: false
+takeaway_from: sg-web-capture-site-access
 tags: [browser-extension, permissions, silent-failure]
 ---
 # The browser extension stopped capturing for 6 days without a single error
@@ -22,4 +22,4 @@ Read the extension's permission state from the browser profile's preferences fil
 Granting access again recaptured 59 messages right away. The extension now detects missing site permission and says so.
 
 ## Takeaway
-Check permissions before selectors. Anything that can fail silently needs an explicit "I'm not running" signal.
+Check permissions before selectors. And anything that can stop silently needs its own alert, so the user isn't the one who finds out six days later.

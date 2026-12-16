@@ -1,7 +1,7 @@
 ---
 date: 2026-12-11
 project: agent-workflow
-reviewed: false
+takeaway_from: light-delegation-claude-quota
 tags: [llm-agents, delegation, measurement, cost]
 ---
 # Delegating work to other coding agents cost as much as doing it myself
@@ -26,4 +26,4 @@ Switched to short specs and "show me the evidence" acceptance. The next week sti
 vs 110 direct tasks at 1.4% with 34% corrections. Delegation is now limited to the hardest class of tasks, and a weekly script checks the numbers.
 
 ## Takeaway
-Measure the coordinator's cost too, not only the worker's.
+Count the coordinator's cost too. If handing a task off costs about as much as doing it, do it yourself. Hand off only the hardest work, with a short brief, and judge the result once by its evidence.

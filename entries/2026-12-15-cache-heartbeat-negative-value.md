@@ -1,7 +1,7 @@
 ---
 date: 2026-12-15
 project: agent-workflow
-reviewed: false
+takeaway_from: cachebeat-auto-global
 tags: [llm, prompt-cache, cost, measurement]
 ---
 # A prompt-cache keep-alive had a great hit rate and still lost money
@@ -23,4 +23,4 @@ The hit rate was the wrong number. What matters is how often a session actually 
 Removed. Expected value was negative.
 
 ## Takeaway
-Count the times the benefit actually happens, not the hit rate.
+Give a new helper a fixed trial, count the times it actually helped, and delete it when the expected value is negative.

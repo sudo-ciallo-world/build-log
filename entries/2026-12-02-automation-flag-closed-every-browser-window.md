@@ -1,7 +1,7 @@
 ---
 date: 2026-12-02
 project: browser-automation
-reviewed: false
+takeaway_from: headless-brave-kills-main
 tags: [browser, puppeteer, site-blocker, incident]
 ---
 # One automation flag made a site blocker close every browser window
@@ -26,4 +26,4 @@ A guard hook now blocks any agent command that launches a browser with that flag
 All automation attaches to the one existing debug browser instead of starting new ones.
 
 ## Takeaway
-Tool defaults can collide with other software's tamper protection. Pin automation to one known browser instance.
+Never start your own copy of the user's main browser from automation. Test only inside the one dedicated debug browser.
