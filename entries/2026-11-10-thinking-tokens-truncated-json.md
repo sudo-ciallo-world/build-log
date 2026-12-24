@@ -1,6 +1,6 @@
 ---
 date: 2026-11-10
-project: focusflow-browser-extension
+project: session-graph
 takeaway_from: model-switch-clear-stuck-failures
 tags: [llm, gemini, max-tokens, json]
 ---

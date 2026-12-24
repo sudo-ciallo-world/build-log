@@ -1,6 +1,6 @@
 ---
 date: 2026-12-23
-project: focusflow-core
+project: session-graph
 takeaway_from: sg-sync-breakpoints-1223
 tags: [sync, transcripts, silent-failure, sqlite]
 ---

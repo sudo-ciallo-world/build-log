@@ -1,6 +1,6 @@
 ---
 date: 2026-11-09
-project: focusflow-browser-extension
+project: session-graph
 takeaway_from: perf-root-cause-architecture-first
 tags: [browser-extension, memory, chrome-storage, cpu-profile]
 ---

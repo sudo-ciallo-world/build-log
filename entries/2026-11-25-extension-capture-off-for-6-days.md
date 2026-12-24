@@ -1,6 +1,6 @@
 ---
 date: 2026-11-25
-project: focusflow-browser-extension
+project: session-graph
 takeaway_from: sg-web-capture-site-access
 tags: [browser-extension, permissions, silent-failure]
 ---
