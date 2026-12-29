@@ -21,7 +21,6 @@ The pre-publish check runs on every commit in a repo's history, not only on the 
 ## Numbers after the fix
 - 30 of 33 repos pass the history check.
 - The 3 that fail stay private until they are deleted and re-uploaded with a fresh history. That step runs only with explicit consent.
-- Private and adult-oriented material now goes to a separate, unlinked account and never reaches the main one.
 
 ## Takeaway
-Private or adult-oriented projects belong on a separate account, never the one I use for job applications. Nothing goes public on its own: in the periodic review I pick which repos to publish, and the scrub keeps being checked after upload.
+Before publishing a repository, check what a reader can still retrieve using old commit IDs. A clean branch does not guarantee that earlier versions are inaccessible.
